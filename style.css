@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    padding: 20px;
+
+    background-color: #111;
+    color: white;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#status {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#plot {
+    width: 1000px;
+    height: 800px;
+
+    margin: auto;
+}
